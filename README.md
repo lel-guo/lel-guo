@@ -1,6 +1,6 @@
 ### Hi, I'm Gary
 
-I build **AI agent workflows**, **quantitative & fundamental research systems**, and **quiet, native macOS & HomeLab utilities**.
+I build **practical AI apps** — and tinker with **native macOS utilities** and **HomeLab automations** on the side.
 
 ---
 
@@ -14,9 +14,9 @@ I build **AI agent workflows**, **quantitative & fundamental research systems**,
 
 #### Focus Areas
 
-- **Agentic Systems & Tooling** — Multi-step research pipelines, automated verification, and developer workflows
-- **Investment Research** — Data-driven company modeling, valuation pipelines, and quantitative analysis
-- **macOS & HomeLab** — Native Swift utilities, Home Assistant automation, self-hosted media & networking
+- **AI Applications** — Practical LLM-powered tools and personal workflow apps
+- **macOS Utilities** — Small, quiet Swift tools that remove everyday friction
+- **HomeLab & Automation** — Home Assistant, living-room media, and self-hosted setups
 
 ---
 
